@@ -17,7 +17,6 @@ An intelligent, modular AI assistant built with Python that leverages Large Lang
 - [How to Run](#how-to-run)
 - [Screenshots](#screenshots)
 - [Future Improvements](#future-improvements)
-- [License](#license)
 
 ---
 
