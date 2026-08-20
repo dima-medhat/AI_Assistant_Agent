@@ -1,6 +1,7 @@
 # AI Assistant Agent
 
 An intelligent, modular AI assistant built with Python that leverages Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and a versatile tool ecosystem to answer queries, perform calculations, manage documents, and more.
+[🚀 Live Demo](https://ai-assistant-agent.streamlit.app/)
 
 ---
 
